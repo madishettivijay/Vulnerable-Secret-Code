@@ -1,0 +1,20 @@
+
+@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Home";
+}
+<h1>Insecure Security Demo</h1>
+<p>You are logged in as: @User?.Identity?.Name</p>
+<p>
+    <a href="/Account/Login">Go to Insecure Login</a>
+</p>
+<ul>
+    <li><a href="/diagnostics/secrets">/diagnostics/secrets</a></li>
+    <li><a href="/diag/aws">/diag/aws</a></li>
+    <li><a href="/diag/openai">/diag/openai</a></li>
+    <li><a href="/diag/3p">/diag/3p</a></li>
+    <li><a href="/diag/github">/diag/github</a></li>
+    <li><a href="/diag/tests">/diag/tests</a></li>
+    <li><a href="/insecure-config/effective">/insecure-config/effective</a></li>
+</ul>
